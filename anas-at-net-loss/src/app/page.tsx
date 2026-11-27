@@ -10,7 +10,7 @@ export default function HomePage() {
       <section className="hero">
 
         <div className="hero__background" />
-        <div  />
+        <div />
         <div className="hero__glow hero__glow--yellow" />
 
         <div className="hero__container">
@@ -43,7 +43,7 @@ export default function HomePage() {
                 href="/for-anas"
                 className="hero__button hero__button--secondary"
               >
-                🔒 For Anas
+                🔒 Message For Anas
               </Link>
 
             </div>
@@ -128,9 +128,11 @@ export default function HomePage() {
             <span>ANAS' BIRDIES?</span>
           </h2>
 
-          <Link href="/race-day">
-            Enter Race Day
-            <span>→</span>
+          <Link
+            href="/for-anas"
+            className="hero__button hero__button--secondary"
+          >
+            🔒 Message For Anas
           </Link>
         </div>
 

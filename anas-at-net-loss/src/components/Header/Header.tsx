@@ -9,7 +9,7 @@ import "./header.css";
 const navItems = [
   {
     href: "/for-anas",
-    label: "For Anas",
+    label: "Message For Anas",
     icon: "🔒",
   }
 ];
