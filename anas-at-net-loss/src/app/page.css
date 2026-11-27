@@ -47,26 +47,6 @@
   pointer-events: none;
 }
 
-.hero__glow--blue {
-  width: 500px;
-  height: 500px;
-
-  right: -180px;
-  top: 80px;
-
-  background: rgba(223, 243, 248, 0.8);
-}
-
-.hero__glow--yellow {
-  width: 350px;
-  height: 350px;
-
-  left: -180px;
-  bottom: -120px;
-
-  background: rgba(255, 243, 196, 0.7);
-}
-
 .hero__container {
   position: relative;
   z-index: 2;

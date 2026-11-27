@@ -11,12 +11,7 @@ const navItems = [
     href: "/for-anas",
     label: "For Anas",
     icon: "🔒",
-  },
-  {
-    href: "/race-day",
-    label: "Race Day",
-    icon: "🏁",
-  },
+  }
 ];
 
 export default function Header() {

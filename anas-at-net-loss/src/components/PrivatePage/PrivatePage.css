@@ -1,0 +1,259 @@
+
+.private-page {
+  position: relative;
+  isolation: isolate;
+  min-height: calc(100vh - 76px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 90px 24px;
+  background: #4e91af;
+}
+
+/* Background texture */
+
+.private-page__background {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+
+  background-image:
+    linear-gradient(
+      rgba(16, 42, 67, 0.035) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(16, 42, 67, 0.035) 1px,
+      transparent 1px
+    );
+
+  background-size: 40px 40px;
+}
+
+.private-page::before,
+.private-page::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  filter: blur(90px);
+  pointer-events: none;
+}
+
+.private-page::before {
+  top: -120px;
+  right: -100px;
+  background: rgba(245, 181, 27, 0.22);
+}
+
+.private-page::after {
+  bottom: -150px;
+  left: -100px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Letter */
+
+.private-page__content {
+  position: relative;
+  width: 100%;
+  max-width: 760px;
+  padding: 65px 75px 35px;
+
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 28px;
+
+  background: #fffaf0;
+  color: #102a43;
+
+  box-shadow:
+    0 30px 80px rgba(16, 42, 67, 0.2),
+    0 5px 20px rgba(16, 42, 67, 0.08);
+}
+
+/* Eyebrow */
+
+.private-page__eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  margin-bottom: 30px;
+
+  color: #168aad;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: 0.25em;
+}
+
+.private-page__eyebrow span {
+  width: 28px;
+  height: 1px;
+  background: #f5b51b;
+}
+
+/* Header */
+
+.private-page__header {
+  text-align: center;
+}
+
+.private-page__icon {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 38px;
+}
+
+.private-page__header h1 {
+  margin: 0;
+
+  color: #102a43;
+  font-family: "Ahkio", sans-serif;
+  font-size: clamp(2.8rem, 6vw, 4.5rem);
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+}
+
+.private-page__header h1 span {
+  display: block;
+  color: #168aad;
+}
+
+.private-page__header p {
+  margin: 22px 0 0;
+  color: #627d98;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Divider */
+
+.private-page__divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin: 38px 0;
+  color: #df3d58;
+  font-size: 14px;
+}
+
+.private-page__divider span:first-child,
+.private-page__divider span:last-child {
+  width: 65px;
+  height: 1px;
+  background: rgba(16, 42, 67, 0.15);
+}
+
+/* Message */
+
+.private-page__body {
+  color: #334e68;
+  font-size: 15px;
+  line-height: 2;
+  white-space: pre-wrap;
+}
+
+.private-page__body p {
+  margin: 0 0 20px;
+}
+
+.private-page__paragraph-space {
+  height: 12px;
+}
+
+/* Sign-off */
+
+.private-page__signoff {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  margin-top: 45px;
+  padding-top: 25px;
+  border-top: 1px solid rgba(16, 42, 67, 0.1);
+}
+
+.private-page__signoff span {
+  color: #627d98;
+  font-size: 13px;
+  font-style: italic;
+}
+
+.private-page__signoff strong {
+  color: #4e91af;
+  font-family: "Ahkio", sans-serif;
+  font-size: 2rem;
+  font-weight: 400;
+}
+
+/* Footer */
+
+.private-page__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 45px;
+  padding-top: 18px;
+  border-top: 1px dashed rgba(16, 42, 67, 0.15);
+
+  color: #8a9baa;
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: 0.15em;
+}
+
+.private-page__footer span:nth-child(2) {
+  color: #df3d58;
+  font-size: 13px;
+}
+
+/* Responsive */
+
+@media (max-width: 640px) {
+  .private-page {
+    min-height: calc(100vh - 76px);
+    padding: 55px 16px;
+  }
+
+  .private-page__content {
+    padding: 42px 25px 25px;
+    border-radius: 22px;
+  }
+
+  .private-page__header h1 {
+    font-size: 3rem;
+  }
+
+  .private-page__header p {
+    font-size: 12px;
+  }
+
+  .private-page__body {
+    font-size: 14px;
+    line-height: 1.9;
+  }
+
+  .private-page__signoff strong {
+    font-size: 1.7rem;
+  }
+
+  .private-page__footer {
+    font-size: 7px;
+    letter-spacing: 0.08em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .private-page::before,
+  .private-page::after {
+    filter: none;
+  }
+}

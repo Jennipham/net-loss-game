@@ -10,7 +10,7 @@ export default function HomePage() {
       <section className="hero">
 
         <div className="hero__background" />
-        <div className="hero__glow hero__glow--blue" />
+        <div  />
         <div className="hero__glow hero__glow--yellow" />
 
         <div className="hero__container">
@@ -40,14 +40,6 @@ export default function HomePage() {
             <div className="hero__actions">
 
               <Link
-                href="/race-day"
-                className="hero__button hero__button--primary"
-              >
-                <span>Start the race</span>
-                <span>→</span>
-              </Link>
-
-              <Link
                 href="/for-anas"
                 className="hero__button hero__button--secondary"
               >
@@ -60,17 +52,17 @@ export default function HomePage() {
 
               <div>
                 <strong>03</strong>
-                <span>Rounds</span>
+                <span>Proposals</span>
               </div>
 
               <div>
                 <strong>🌍</strong>
-                <span>Around The world</span>
+                <span>Discover the locations</span>
               </div>
 
               <div>
                 <strong> 🏸</strong>
-                <span>10 Shuttles</span>
+                <span>Find the Shuttles</span>
               </div>
 
             </div>
@@ -94,7 +86,7 @@ export default function HomePage() {
             </div>
 
             <h2>
-              <span>THREE CHALLENGES</span>
+              <span>THREE PROPOSALS</span>
             </h2>
           </div>
 
@@ -102,23 +94,23 @@ export default function HomePage() {
 
             <MissionCard
               number="01"
-              title="Three Little Words"
-              icon="///"
-              description="Solve the clues. Combine the answers. Discover a location hidden in three little words."
+              title="Escape Room Puzzles"
+              icon="🧩"
+              description="In teams, race to solve the puzzles and discover the hidden location of Anas' birdies."
             />
 
             <MissionCard
               number="02"
-              title="Coordinates"
-              icon="◎"
-              description="Crack the puzzles and turn the answers into a set of coordinates."
+              title="'Murder Mystery Theme'"
+              icon="🕵️‍♂️"
+              description="Social deduction game where players work together to figure out who stole Anas' birdies."
             />
 
             <MissionCard
               number="03"
-              title="First Letters"
-              icon="A→Z"
-              description="Solve every answer. Take the first letter. Let the hidden location reveal itself."
+              title="Scavenger Hunt"
+              icon="🗺️"
+              description="Physical search for shuttlecocks based on clues and hints."
             />
 
           </div>
