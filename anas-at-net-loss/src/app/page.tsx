@@ -94,14 +94,14 @@ export default function HomePage() {
 
             <MissionCard
               number="01"
-              title="Escape Room Puzzles"
+              title="Escape Room"
               icon="🧩"
               description="In teams, race to solve the puzzles and discover the hidden location of Anas' birdies."
             />
 
             <MissionCard
               number="02"
-              title="'Murder Mystery Theme'"
+              title="Murder Mystery"
               icon="🕵️‍♂️"
               description="Social deduction game where players work together to figure out who stole Anas' birdies."
             />
